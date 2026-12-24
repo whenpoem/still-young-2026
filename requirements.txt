@@ -1,0 +1,17 @@
+numpy
+scipy
+opencv-python-headless
+pillow
+moderngl
+freetype-py
+mapbox_earcut
+shapely
+torch
+huggingface_hub
+transformers
+timm
+kornia
+einops
+requests
+beautifulsoup4
+lxml
